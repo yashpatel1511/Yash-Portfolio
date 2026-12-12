@@ -9,7 +9,7 @@ export const SITE = {
   location: "Navsari,Gujarat,India,396436",
   email: "ympatel001@gmail.com",
   phone: "+91 83206 31943",
-  resumeUrl: "/YASHFRONTEND.pdf",
+  resumeUrl: "/YASH_PATEL_FRONTEND_DEVELOPER0.pdf",
 };
 
 export const navLinks: NavLink[] = [
