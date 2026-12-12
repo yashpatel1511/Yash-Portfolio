@@ -108,7 +108,7 @@ export const skillGroups: SkillGroup[] = [
 
 export const projects: Project[] = [
   {
-   title: "Lanari Slik Saree",
+   title: "Harvi Slik Saree",
    description:
      "A primium and elegent saree e-commerce website designed to showcase traditional saree collections.The website focuses on luxuious visual experience,easy product discovery,responsive design, and a smooth shopping interface.  ",
    image: laneri,
